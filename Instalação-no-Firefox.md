@@ -2,20 +2,24 @@
 
 ## Instrução Intuitiva :fox_face:
 
-:dart: Etapa 01 ->
+:dart: Etapa 01 -> Acessar a página de instalação de extensão do Navegador 
 
-> Nessa etapa é preciso...
+> Com a URL destacada a seguir na imagem, acesse a página de instalação de extensão do Navegador
 
-![](https://raw.githubusercontent.com/gabrielf7/ver-video-rapido/main/vvr-manifest-v3/src/instruir-img-00.png)
+```browser
+about:debugging#/runtime/this-firefox
+```
 
-:dart: Etapa 02 ->
+![URL de Instalação da Extensão](https://raw.githubusercontent.com/gabrielf7/ver-video-rapido/main/wiki/firefox/firefox-img-01.png)
 
-> Nessa etapa é preciso...
+:dart: Etapa 02 -> Inserir a extensão localmente
 
-![](https://raw.githubusercontent.com/gabrielf7/ver-video-rapido/main/vvr-manifest-v3/src/instruir-img-00.png)
+> Clicar no botão "Carregar extensão temporária..." para inserir a extensão.
 
-:dart: Etapa 03 ->
+![Clicar no botão para carregar a extensão](https://raw.githubusercontent.com/gabrielf7/ver-video-rapido/main/wiki/firefox/firefox-img-02.png)
 
-> Nessa etapa é preciso...
+:dart: Etapa 03 -> Procurar a pasta da extensão 
 
-![](https://raw.githubusercontent.com/gabrielf7/ver-video-rapido/main/vvr-manifest-v3/src/instruir-img-00.png)
+> Procurar a pasta e selecionar o arquivo "manifest.json" para inserir corretamente a extensão.
+
+![Procurar a pasta da extensão](https://raw.githubusercontent.com/gabrielf7/ver-video-rapido/main/wiki/firefox/firefox-img-03.png)
