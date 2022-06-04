@@ -1,5 +1,3 @@
-# Configuração
-
 &nbsp; 
 
 ## :clock7: Instruções Básicas
