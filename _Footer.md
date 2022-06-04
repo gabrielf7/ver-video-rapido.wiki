@@ -1,1 +1,1 @@
-© 2022 Ver Vídeo Rápido é a melhor ferramenta para acelerar ou diminuir velocidade em vídeos transmitidos pela Web.
+© 2022 Ver Vídeo Rápido é a melhor ferramenta para acelerar ou diminuir velocidade em vídeos transmitidos pela internet.
