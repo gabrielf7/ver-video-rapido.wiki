@@ -20,6 +20,6 @@ about:debugging#/runtime/this-firefox
 
 :dart: Etapa 03 -> Procurar a pasta da extensão 
 
-> Procurar a pasta e selecionar o arquivo "manifest.json" para inserir corretamente a extensão.
+> Procurar a pasta e selecionar o arquivo "manifest.json" para depois clicar em "Abrir".
 
 ![Procurar a pasta da extensão](https://raw.githubusercontent.com/gabrielf7/ver-video-rapido/main/wiki/firefox/firefox-img-03.png)
