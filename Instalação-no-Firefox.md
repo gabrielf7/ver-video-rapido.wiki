@@ -1,5 +1,8 @@
 &nbsp; 
 
+## :clock7: Baixar a Aplicação
+- [Acessar Extensão](https://github.com/gabrielf7/ver-video-rapido/wiki/Download)
+
 ## Instrução Intuitiva :fox_face:
 
 :dart: Etapa 01 -> Acessar a página de instalação de extensão do Navegador 
