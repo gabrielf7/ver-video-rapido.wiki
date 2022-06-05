@@ -7,7 +7,7 @@
 > Com a URL destacada a seguir na imagem, acesse a página de instalação de extensão do Navegador
 
 ```browser
-chrome://extensions/
+opera://extensions/
 ```
 
 ![URL de Instalação da Extensão](https://raw.githubusercontent.com/gabrielf7/ver-video-rapido/main/wiki/opera/opera-img-01.png)
