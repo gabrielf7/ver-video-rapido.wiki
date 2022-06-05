@@ -1,5 +1,8 @@
 &nbsp; 
 
+## :clock7: Baixar a Aplicação
+- [Acessar Extensão](https://github.com/gabrielf7/ver-video-rapido/wiki/Download)
+
 ## Instrução Intuitiva :monocle_face:
 
 Sobre os navegadores com base no chromium, a seguir há de ser indicado o tutorial para cada um deles, para que possa testar localmente esta extensão.
